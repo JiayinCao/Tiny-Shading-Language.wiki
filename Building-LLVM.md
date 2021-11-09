@@ -15,4 +15,5 @@ Rather than detailed guide, simply run the following command on Mac in the root 
 - cmake -DLLVM_TARGET_ARCH=aarch64 -DCMAKE_INSTALL_PREFIX=./llvm -DCMAKE_BUILD_TYPE=Release ../llvm
 - make -j 6
 - make install
+
 After these steps, there will be a new folder ```llvm``` in the newly created ```build``` folder. And copying the folder to tsl dependency folder should work.
