@@ -9,7 +9,7 @@ To access llvm 10.0, here is the [link](https://github.com/llvm/llvm-project/rel
 As Apple is transiting from Intel Mac to Apple Silicon, there are two different platforms available on the market.
 
 ## Compiling on Arm Mac
-Rather than detailed guide, simply run the following command on Mac in the root directory of the source code.
+Simply run the following command on Mac in the root directory of the source code.
 - mkdir build
 - cd build
 - cmake -DLLVM_TARGET_ARCH=aarch64 -DCMAKE_INSTALL_PREFIX=./llvm -DCMAKE_BUILD_TYPE=Release ../llvm
